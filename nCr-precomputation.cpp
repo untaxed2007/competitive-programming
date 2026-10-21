@@ -19,7 +19,7 @@ ll power(ll b, ll e, ll m = MOD) { // binary exponentiation O(log2e)
     return r;
 }
 
-void precompute() { // O(N)
+void precompute() { // O(N) fermat algo to calc inv modulo
     fact[0] = 1;
     for (int i = 1; i < N; i++) fact[i] = fact[i - 1] * i % MOD;
 
